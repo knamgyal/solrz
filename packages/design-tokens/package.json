@@ -1,0 +1,23 @@
+{
+  "name": "@solrz/design-tokens",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/index.ts",
+  "peerDependencies": {
+    "react": "19.1.0",
+    "react-native": "0.81.3",
+    "expo": "*",
+    "nativewind": "^4.1.23"
+  },
+  "peerDependenciesMeta": {
+    "expo": {
+      "optional": true
+    },
+    "nativewind": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  }
+}

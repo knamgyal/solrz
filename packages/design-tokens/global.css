@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* =========================================================
+     Light Theme (Default)
+     ========================================================= */
+  :root {
+    /* Canvas */
+    --color-bg-canvas-start: 250 208 196;
+    --color-bg-canvas-end: 225 226 255;
+    --color-bg-surface: 255 255 255;
+
+    /* Glass */
+    --color-bg-glass: 255 255 255;
+    --color-bg-glass-opacity: 0.4;
+
+    /* Text */
+    --color-text-primary: 45 52 54;
+    --color-text-secondary: 149 165 166;
+
+    /* Actions */
+    --color-action-primary: 255 107 107;
+    --color-action-secondary: 249 168 38;
+
+    /* Icons */
+    --color-icon-default: 52 73 102;
+
+    /* Shadows */
+    --color-shadow-ambient: 0 0 0;
+    --shadow-ambient-opacity: 0.1;
+
+    --color-shadow-glow: 255 107 107;
+    --shadow-glow-opacity: 0.3;
+
+    /* Categories */
+    --color-category-education: 255 232 232;
+    --color-category-social: 255 244 224;
+    --color-category-environment: 224 247 250;
+    --color-category-medical: 243 229 245;
+  }
+
+  /* =========================================================
+     Dark Theme
+     ========================================================= */
+  .dark {
+    --color-bg-canvas-start: 15 23 42;
+    --color-bg-canvas-end: 30 41 59;
+    --color-bg-surface: 17 24 39;
+
+    --color-bg-glass: 255 255 255;
+    --color-bg-glass-opacity: 0.08;
+
+    --color-text-primary: 229 231 235;
+    --color-text-secondary: 156 163 175;
+
+    --color-action-primary: 255 122 122;
+    --color-action-secondary: 251 191 36;
+
+    --color-icon-default: 203 213 225;
+
+    --shadow-ambient-opacity: 0.6;
+    --shadow-glow-opacity: 0.35;
+  }
+}

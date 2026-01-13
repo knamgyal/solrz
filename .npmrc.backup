@@ -1,0 +1,18 @@
+# ============================
+# PNPM Monorepo & Expo Fixes
+# ============================
+
+# 1️⃣ Enable shamefully-hoist to flatten node_modules for Metro
+#    This resolves "Cannot find module" errors in Windows monorepos
+shamefully-hoist=true
+
+# 3️⃣ Ensure strict peer deps are disabled for Expo packages
+#    Prevents peer dep conflicts during install
+strict-peer-dependencies=false
+
+# 4️⃣ Save exact versions to avoid mismatches in monorepo
+save-exact=true
+
+# 6️⃣ Auto-install peers for Expo packages
+auto-install-peers=true
+

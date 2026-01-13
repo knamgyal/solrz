@@ -1,0 +1,21 @@
+{
+  "name": "Solrz",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "mobile": "pnpm --filter @solrz/mobile start",
+    "mobile:clear": "pnpm --filter @solrz/mobile clear",
+    "mobile:tunnel": "pnpm --filter @solrz/mobile tunnel",
+    "mobile:ios": "pnpm --filter @solrz/mobile ios",
+    "mobile:android": "pnpm --filter @solrz/mobile android",
+    "install:all": "pnpm install"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  },
+  "packageManager": "pnpm@10.0.0"
+}

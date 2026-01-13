@@ -1,0 +1,17 @@
+{
+  "name": "Solrz",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "mobile": "pnpm -C apps/mobile start",
+    "mobile:clear": "pnpm -C apps/mobile clear",
+    "mobile:ios": "pnpm -C apps/mobile ios",
+    "mobile:android": "pnpm -C apps/mobile android"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+
+  }
+}

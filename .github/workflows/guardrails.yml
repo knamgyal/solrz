@@ -1,0 +1,42 @@
+﻿name: Guardrails
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  monorepo-guardrails:
+    runs-on: windows-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "pnpm"
+
+      - name: Enable pnpm
+        shell: pwsh
+        run: |
+          corepack enable
+          corepack prepare pnpm@10.0.0 --activate
+          pnpm -v
+
+      - name: Install dependencies (locked)
+        shell: pwsh
+        run: pnpm install --frozen-lockfile
+
+      # ---- Guardrail 1: React / RN singleton check ----
+      - name: Check React singleton
+        shell: pwsh
+        run: pnpm run check:react-singleton
+
+      # ---- Guardrail 2: Workspace integrity (non-fatal) ----
+      - name: Validate workspace graph
+        shell: pwsh
+        run: pnpm -r list

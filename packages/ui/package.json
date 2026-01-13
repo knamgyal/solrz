@@ -1,0 +1,26 @@
+{
+  "name": "@solrz/ui",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/index.ts",
+  "peerDependencies": {
+    "react": "19.1.0",
+    "react-native": "0.81.3",
+    "expo": "*",
+    "react-native-reanimated": "~4.1.6",
+    "react-native-svg": "15.9.0",
+    "expo-blur": "~15.0.8",
+    "expo-linear-gradient": "~14.0.1",
+    "nativewind": "^4.1.23"
+  },
+  "peerDependenciesMeta": {
+    "expo": { "optional": true },
+    "nativewind": { "optional": true }
+  },
+  "dependencies": {
+    "@solrz/design-tokens": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  }
+}
