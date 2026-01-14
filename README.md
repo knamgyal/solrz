@@ -1,2 +1,2 @@
-# solrz
-solrz mvp build
+# yombri
+yombri mvp build
