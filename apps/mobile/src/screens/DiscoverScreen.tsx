@@ -11,7 +11,7 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { StatusBar } from 'expo-status-bar';
 import { LinearGradient } from 'expo-linear-gradient';
 import { BlurView } from 'expo-blur';
-import { useTheme, coreTokens } from '@solrz/design-tokens';
+import { useTheme, coreTokens } from '@yombri/design-tokens';
 import { useNavigation } from '@react-navigation/native';
 import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import type { RootStackParamList } from '../navigation/types';
@@ -22,9 +22,9 @@ import {
   EventCard,
   RSVPButton,
   FAB,
-} from '@solrz/ui';
+} from '@yombri/ui';
 
-import type { EventCategory } from '@solrz/ui/src/categoryColors';
+import type { EventCategory } from '@yombri/ui/src/categoryColors';
 
 /* ============================================================
  * Category Definitions
@@ -145,7 +145,7 @@ export function DiscoverScreen() {
                     { color: isDark ? '#FFFFFF' : '#2D3436' },
                   ]}
                 >
-                  SOLRZ
+                  yombri
                 </Text>
               </View>
 
@@ -305,3 +305,4 @@ const styles = StyleSheet.create({
     marginBottom: 16,
   },
 });
+

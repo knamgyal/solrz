@@ -24,3 +24,4 @@ export const FAB: React.FC<FABProps> = ({ onPress, label = '+' }) => {
     </Pressable>
   );
 };
+

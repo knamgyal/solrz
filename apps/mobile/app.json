@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "solrz",
-    "slug": "solrz-mobile",
+    "name": "yombri",
+    "slug": "yombri-mobile",
     "version": "1.0.0",
     "userInterfaceStyle": "automatic",
     "orientation": "portrait",
@@ -19,17 +19,18 @@
     ],
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.solrz.mobile"
+      "bundleIdentifier": "com.yombri.mobile"
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#FFFFFF"
       },
-      "package": "com.solrz.mobile"
+      "package": "com.yombri.mobile"
     },
     "web": {
       "favicon": "./assets/favicon.png"
     }
   }
 }
+

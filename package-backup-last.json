@@ -1,5 +1,5 @@
 {
-  "name": "Solrz",
+  "name": "yombri",
   "version": "1.0.0",
   "private": true,
   "workspaces": [
@@ -7,11 +7,11 @@
     "packages/*"
   ],
   "scripts": {
-    "mobile": "pnpm --filter @solrz/mobile start",
-    "mobile:clear": "pnpm --filter @solrz/mobile clear",
-    "mobile:tunnel": "pnpm --filter @solrz/mobile tunnel",
-    "mobile:ios": "pnpm --filter @solrz/mobile ios",
-    "mobile:android": "pnpm --filter @solrz/mobile android",
+    "mobile": "pnpm --filter @yombri/mobile start",
+    "mobile:clear": "pnpm --filter @yombri/mobile clear",
+    "mobile:tunnel": "pnpm --filter @yombri/mobile tunnel",
+    "mobile:ios": "pnpm --filter @yombri/mobile ios",
+    "mobile:android": "pnpm --filter @yombri/mobile android",
     "install:all": "pnpm install"
   },
   "devDependencies": {
@@ -19,3 +19,4 @@
   },
   "packageManager": "pnpm@10.0.0"
 }
+

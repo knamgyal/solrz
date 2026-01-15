@@ -1,4 +1,4 @@
-﻿name: Guardrails
+name: Guardrails
 
 on:
   push:
@@ -40,3 +40,4 @@ jobs:
       - name: Validate workspace graph
         shell: pwsh
         run: pnpm -r list
+

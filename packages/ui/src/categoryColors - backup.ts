@@ -21,3 +21,4 @@ export const CATEGORY_LABELS: Record<EventCategory, string> = {
   art: 'Art',
   tech: 'Tech',
 };
+

@@ -2,7 +2,7 @@ import '../../packages/design-tokens/global.css';
 import React from 'react';
 import { View } from 'react-native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
-import { ThemeProvider, useTheme } from '@solrz/design-tokens';
+import { ThemeProvider, useTheme } from '@yombri/design-tokens';
 import { RootNavigator } from './src/navigation/RootNavigator';
 
 function AppShell() {
@@ -24,3 +24,4 @@ export default function App() {
     </SafeAreaProvider>
   );
 }
+

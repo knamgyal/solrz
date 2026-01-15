@@ -1,5 +1,5 @@
 {
-  "name": "@solrz/ui",
+  "name": "@yombri/ui",
   "version": "1.0.0",
   "private": true,
   "main": "src/index.ts",
@@ -18,9 +18,10 @@
     "nativewind": { "optional": true }
   },
   "dependencies": {
-    "@solrz/design-tokens": "workspace:*"
+    "@yombri/design-tokens": "workspace:*"
   },
   "devDependencies": {
     "typescript": "^5.3.3"
   }
 }
+

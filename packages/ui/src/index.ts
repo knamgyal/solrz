@@ -3,7 +3,8 @@ export { CategoryPill } from './CategoryPill';
 export { EventCard } from './EventCard';
 export { RSVPButton } from './RSVPButton';
 export { FAB } from './FAB';
-export { SolrzLogo } from './SolrzLogo';
+export { yombriLogo } from './yombriLogo';
 
 // 🔑 Export category types for consumers
 export type { EventCategory } from './categoryColors';
+

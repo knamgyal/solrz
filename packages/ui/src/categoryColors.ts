@@ -59,3 +59,4 @@ export function getCategoryLabel(category?: EventCategory): string {
   warnInvalidCategory(category);
   return CATEGORY_LABELS?.[category as EventCategory] ?? DEFAULT_CATEGORY_LABEL;
 }
+

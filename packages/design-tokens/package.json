@@ -1,5 +1,5 @@
 {
-  "name": "@solrz/design-tokens",
+  "name": "@yombri/design-tokens",
   "version": "1.0.0",
   "private": true,
   "main": "src/index.ts",
@@ -21,3 +21,4 @@
     "typescript": "^5.3.3"
   }
 }
+

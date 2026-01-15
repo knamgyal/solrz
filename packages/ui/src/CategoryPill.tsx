@@ -33,3 +33,4 @@ export const CategoryPill: React.FC<CategoryPillProps> = ({
     </Pressable>
   );
 };
+

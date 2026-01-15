@@ -12,7 +12,7 @@ import { StatusBar } from 'expo-status-bar';
 import { LinearGradient } from 'expo-linear-gradient';
 import { BlurView } from 'expo-blur';
 import Animated, { FadeIn, SlideInDown } from 'react-native-reanimated';
-import { useTheme, coreTokens } from '@solrz/design-tokens';
+import { useTheme, coreTokens } from '@yombri/design-tokens';
 import type { NativeStackScreenProps } from '@react-navigation/native-stack';
 import type { RootStackParamList } from '../navigation/types';
 
@@ -256,3 +256,4 @@ const styles = StyleSheet.create({
     letterSpacing: 0.5,
   },
 });
+

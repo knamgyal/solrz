@@ -18,3 +18,4 @@ export function RootNavigator() {
     </NavigationContainer>
   );
 }
+

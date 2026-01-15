@@ -1,5 +1,5 @@
 {
-  "name": "@solrz/mobile",
+  "name": "@yombri/mobile",
   "version": "1.0.0",
   "private": true,
   "main": "index.js",
@@ -15,8 +15,8 @@
     "@react-navigation/bottom-tabs": "^6.6.1",
     "@react-navigation/native": "^6.1.18",
     "@react-navigation/native-stack": "^6.11.0",
-    "@solrz/design-tokens": "workspace:*",
-    "@solrz/ui": "workspace:*",
+    "@yombri/design-tokens": "workspace:*",
+    "@yombri/ui": "workspace:*",
     "expo": "~54.0.0",
     "expo-blur": "~15.0.8",
     "expo-linear-gradient": "~14.0.1",
@@ -39,3 +39,4 @@
     "typescript": "^5.3.3"
   }
 }
+

@@ -1,12 +1,12 @@
 import React from 'react';
 import Svg, { Circle } from 'react-native-svg';
-import { useTheme } from '@solrz/design-tokens';
+import { useTheme } from '@yombri/design-tokens';
 
-interface SolrzLogoProps {
+interface yombriLogoProps {
   size?: number;
 }
 
-export const SolrzLogo: React.FC<SolrzLogoProps> = ({ size = 32 }) => {
+export const yombriLogo: React.FC<yombriLogoProps> = ({ size = 32 }) => {
   const { isDark } = useTheme();
 
   return (
@@ -16,3 +16,4 @@ export const SolrzLogo: React.FC<SolrzLogoProps> = ({ size = 32 }) => {
     </Svg>
   );
 };
+

@@ -4,7 +4,7 @@ import { Text, StyleSheet, View } from 'react-native';
 import { BlurView } from 'expo-blur';
 import { LinearGradient } from 'expo-linear-gradient';
 
-import { useTheme, coreTokens } from '@solrz/design-tokens';
+import { useTheme, coreTokens } from '@yombri/design-tokens';
 import type { MainTabParamList } from './types';
 
 import { DiscoverScreen } from '../screens/DiscoverScreen';
@@ -118,3 +118,4 @@ const styles = StyleSheet.create({
     fontWeight: 'bold',
   },
 });
+

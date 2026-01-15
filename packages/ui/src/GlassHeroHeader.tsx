@@ -1,7 +1,7 @@
 import React from 'react';
 import { View, Text, StyleSheet } from 'react-native';
 import { BlurView } from 'expo-blur';
-import { useTheme } from '@solrz/design-tokens';
+import { useTheme } from '@yombri/design-tokens';
 
 type GlassHeroHeaderProps = {
   title: string;
@@ -125,3 +125,4 @@ const styles = StyleSheet.create({
     fontWeight: '600',
   },
 });
+

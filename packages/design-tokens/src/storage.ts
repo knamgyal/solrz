@@ -185,3 +185,4 @@ export function getStorageType(): 'AsyncStorage' | 'MMKV' {
  */
 export const syncStorage: SyncStorage | null =
   storageInstance instanceof MMKVAdapter ? storageInstance : null;
+

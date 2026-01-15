@@ -59,3 +59,4 @@ export const coreTokens = {
     medical: '#F3E5F5',
   },
 } as const;
+

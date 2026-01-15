@@ -4,17 +4,17 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import { StatusBar } from 'expo-status-bar';
 import { LinearGradient } from 'expo-linear-gradient';
 import { BlurView } from 'expo-blur';
-import { useTheme, coreTokens } from '@solrz/design-tokens';
+import { useTheme, coreTokens } from '@yombri/design-tokens';
 import { useNavigation } from '@react-navigation/native';
 import type { NativeStackNavigationProp } from '@react-navigation/native-stack';
 import type { RootStackParamList } from '../navigation/types';
 
 // Import components individually
-import { GlassHeroHeader } from '@solrz/ui';
-import { CategoryPill } from '@solrz/ui';
-import { EventCard } from '@solrz/ui';
-import { RSVPButton } from '@solrz/ui';
-import { FAB } from '@solrz/ui';
+import { GlassHeroHeader } from '@yombri/ui';
+import { CategoryPill } from '@yombri/ui';
+import { EventCard } from '@yombri/ui';
+import { RSVPButton } from '@yombri/ui';
+import { FAB } from '@yombri/ui';
 
 const categories = ['All', 'Education', 'Social', 'Environment', 'Medical'] as const;
 
@@ -81,7 +81,7 @@ export function DiscoverScreen() {
                   resizeMode="contain"
                 />
                 <Text style={[styles.brandText, { color: isDark ? '#FFFFFF' : '#2D3436' }]}>
-                  SOLRZ
+                  yombri
                 </Text>
               </View>
 
@@ -223,3 +223,4 @@ const styles = StyleSheet.create({
     marginBottom: 16,
   }
 });
+
